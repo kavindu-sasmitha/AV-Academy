@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AV Academy - Video Series</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" href="/assets/images/dashlogo.png" type="image/png" />
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .navbar-nav.active {
+            display: flex;
+        }
+
+        .modal {
+            display: none;
+        }
+
+        .modal.show {
+            display: block;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header>
+        <nav class="bg-white shadow-lg sticky top-0 z-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <a class="text-2xl font-bold text-gray-800" href="index.html">AV <span
+                            class="text-blue-600">Academy</span></a>
+                    <button class="navbar-toggler sm:hidden text-2xl text-gray-600 focus:outline-none"
+                        aria-label="Toggle navigation">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <div class="navbar-collapse flex items-center">
+                        <ul class="navbar-nav hidden sm:flex items-center space-x-6 ml-auto">
+                            <li class="nav-item">
+                                <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2"
+                                    href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2"
+                                    href="courses.html">Courses</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2"
+                                    href="about.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2"
+                                    aria-current="page" href="videos.html">Video Series</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2"
+                                    href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                        <div class="navbar-buttons flex items-center space-x-4 ml-6">
+                            <a href="#"
+                                class="btn text-blue-600 border border-blue-600 px-4 py-2 rounded-md hover:bg-blue-600 hover:text-white transition"
+                                id="login-btn">Login</a>
+                            <a href="#"
+                                class="btn bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition"
+                                id="register-btn">Register</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mobile Menu -->
+                <ul class="navbar-nav sm:hidden flex-col space-y-2 mt-4 bg-white p-4 shadow-md">
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2"
+                            href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2"
+                            href="courses.html">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2"
+                            href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2" aria-current="page"
+                            href="videos.html">Video Series</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-600 hover:text-blue-600 font-medium px-3 py-2"
+                            href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Video Series Section -->
+    <section class="video-series py-16 bg-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-800 mb-12">Our Video Series</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div>
+                    <div
+                        class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition transform hover:scale-105">
+                        <img src="https://images.unsplash.com/photo-1542744173-05336fcc7ad4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+                            alt="Video Series 1" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                            <h5 class="text-xl font-semibold mb-2">Introduction to Video Editing</h5>
+                            <p class="text-gray-600 mb-4">
+                                Learn the basics of video editing, including software tools, cutting techniques, and
+                                storytelling fundamentals.
+                            </p>
+                            <a href="#free-video"
+                                class="btn bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition w-full text-center">Watch
+                                Now</a>
+                        </div>
+                    </div>
+                    <video controls muted class="w-full mt-4 rounded-lg shadow-md" id="free-video">
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div>
+                    <div
+                        class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition transform hover:scale-105">
+                        <img src="https://images.unsplash.com/photo-1516321310769-2b64f5d69758?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+                            alt="Video Series 2" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                            <h5 class="text-xl font-semibold mb-2">Advanced Color Grading</h5>
+                            <p class="text-gray-600 mb-4">
+                                Master color grading techniques to enhance the visual appeal of your videos with
+                                professional tools.
+                            </p>
+                            <button
+                                class="btn bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition w-full"
+                                data-video="color-grading">Watch Now</button>
+                            <p class="text-sm text-gray-500 mt-2">Requires subscription email</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div
+                        class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition transform hover:scale-105">
+                        <img src="https://images.unsplash.com/photo-1504276042298-0a9e5f5e7b24?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+                            alt="Video Series 3" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                            <h5 class="text-xl font-semibold mb-2">Motion Graphics Essentials</h5>
+                            <p class="text-gray-600 mb-4">
+                                Create stunning motion graphics and animations to elevate your video projects to the
+                                next level.
+                            </p>
+                            <button
+                                class="btn bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition w-full"
+                                data-video="motion-graphics">Watch Now</button>
+                            <p class="text-sm text-gray-500 mt-2">Requires subscription email</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Email Access Modal -->
+    <div class="modal fixed inset-0 bg-black bg-opacity-50 z-50 overflow-auto" id="emailModal" tabindex="-1"
+        aria-hidden="true">
+        <div class="max-w-md mx-auto mt-24 bg-white rounded-lg shadow-lg">
+            <div class="p-4 border-b flex justify-between items-center">
+                <h5 class="text-lg font-semibold">Enter Your Email</h5>
+                <button type="button" class="btn-close text-xl text-gray-600 hover:text-gray-800 focus:outline-none"
+                    aria-label="Close">&times;</button>
+            </div>
+            <div class="p-6">
+                <p class="mb-4">Please enter your subscription email to access this video.</p>
+                <form id="emailForm">
+                    <div class="mb-4">
+                        <input type="email"
+                            class="w-full p-3 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600"
+                            id="emailInput" placeholder="your.email@example.com" required />
+                        <div class="invalid-feedback text-red-500 text-sm mt-1 hidden">Please enter a valid email
+                            address.</div>
+                    </div>
+                </form>
+            </div>
+            <div class="p-4 border-t flex justify-end space-x-2">
+                <button type="button"
+                    class="btn bg-gray-500 text-white px-4 py-2 rounded-md hover:bg-gray-600 transition">Cancel</button>
+                <button type="button"
+                    class="btn bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition"
+                    id="submitEmail">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-between items-center">
+                <a href="index.html" class="text-xl font-bold text-white">AV Academy</a>
+                <div class="footer-socials flex space-x-4 mt-4 sm:mt-0">
+                    <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <p class="text-center mt-6 text-gray-400">&copy; 2025 AV Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script>
+        document.getElementById("login-btn").addEventListener("click", function (e) {
+            e.preventDefault();
+            alert("Login functionality coming soon!");
+        });
+        document.getElementById("register-btn").addEventListener("click", function (e) {
+            e.preventDefault();
+            alert("Register functionality coming soon!");
+        });
+        document.querySelector(".navbar-toggler").addEventListener("click", () => {
+            document.querySelector(".navbar-nav").classList.toggle("active");
+        });
+        const modal = document.getElementById("emailModal");
+        const closeBtn = document.querySelector(".btn-close");
+        const cancelBtn = document.querySelector(".btn-secondary");
+        let currentVideo = "";
+        document.querySelectorAll("[data-video]").forEach((button) => {
+            button.addEventListener("click", function () {
+                currentVideo = this.getAttribute("data-video");
+                modal.classList.add("show");
+                document.body.style.overflow = "hidden";
+            });
+        });
+        closeBtn.addEventListener("click", () => {
+            modal.classList.remove("show");
+            document.body.style.overflow = "";
+        });
+        cancelBtn.addEventListener("click", () => {
+            modal.classList.remove("show");
+            document.body.style.overflow = "";
+        });
+        document.getElementById("submitEmail").addEventListener("click", function () {
+            const emailInput = document.getElementById("emailInput");
+            const email = emailInput.value;
+            const emailRegex = /.+@.+\..+/;
+            if (emailRegex.test(email)) {
+                emailInput.classList.remove("is-invalid");
+                emailInput.classList.add("is-valid");
+                alert(`Access granted to ${currentVideo.replace("-", " ")} video!`);
+                window.location.href = `#${currentVideo}`;
+                modal.classList.remove("show");
+                document.body.style.overflow = "";
+                emailInput.value = "";
+                emailInput.classList.remove("is-valid");
+            } else {
+                emailInput.classList.remove("is-valid");
+                emailInput.classList.add("is-invalid");
+                document.querySelector(".invalid-feedback").classList.remove("hidden");
+            }
+        });
+    </script>
+</body>
+
+</html>
